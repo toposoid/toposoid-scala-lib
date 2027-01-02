@@ -1,4 +1,4 @@
-FROM toposoid/toposoid-scala-lib-base:0.7-SNAPSHOT
+FROM toposoid/toposoid-scala-lib-base:0.7
 
 ARG TARGET_BRANCH
 WORKDIR /app
